@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.Python
+*.egg-info/
+dist/
+build/
+venv/
+.env
+
+# Excel output (generated files)
+*.xlsx
+*.xls
+
+# IDE
+.vscode/
+.idea/
+
+# Claude
+.claude/
